@@ -14,3 +14,4 @@ like this code:
         norm3_x = self.norm3(x.float())
         x = self.ff(norm3_x.half()) + x 
 ```
+- if i am not covert to half then get this error: RuntimeError: expected scalar type Half but found Float
